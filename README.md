@@ -1,5 +1,7 @@
 # ShopReady Check
 
+**More info:** https://facilo.es/proyectos/shopready/
+
 Find out what an online store will say about your 3D product model before you upload it.
 
 ShopReady Check is a Blender add-on. It reads your model and tests it against the published 3D rules of Shopify and Amazon, and against a general web glTF profile. For each rule it shows what it measured, the limit, and why the rule exists, with a link to the store's own page and the date we checked it.
