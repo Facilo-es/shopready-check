@@ -10,6 +10,10 @@ ShopReady Check is a Blender add-on. It reads your model and tests it against th
 
 General mesh checkers tell you about geometry. ShopReady Check tells you what a specific store asks for: Shopify's one mesh and one material, Amazon's 200,000 triangle limit and 2K to 4K square textures, allowed glTF extensions, texture size and format, PBR texture setup, real-world size and where the base sits. Every rule cites its source.
 
+## Need the fixes too?
+
+ShopReady Check tells you what fails. **ShopReady 3D** (USD 29) also fixes most of those failures in one click, exports the GLB (and the USDZ for Shopify, when your Blender can write it) that passes, and makes a pass sheet you can send your client: https://superhivemarket.com/products/shopready-3d
+
 ## Install
 
 ShopReady Check is on Blender Extensions: https://extensions.blender.org/add-ons/shopready-check/
